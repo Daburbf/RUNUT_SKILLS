@@ -65,26 +65,7 @@ The helper preserves row order, uses equally spaced categories, and rejects miss
 3. Retain editable originals. Prefer a compatible vector export for line art. For raster images, check pixel dimensions at the placed size against the publisher's requirements. Inspect text, axes, legends, labels and source lines in the final PDF and DOCX.
 4. Compare all numbers and claims across text, abstract, figures, tables and appendices. Review grayscale contrast, clipping, page breaks, captions separated from objects, repeated numbering and incorrect links. A text-color check cannot inspect text baked into images. Record only the checks performed.
 
-## Additional skill sources
-
-These 12 upstream skill files were checked for scope. They are optional references. No installation or execution is implied. License notes reflect the skill metadata or linked repository. Verify exact terms before redistributing any materials. External services, libraries, data and templates can have separate conditions.
-
-| Skill | Useful application | Limit or license |
-|---|---|---|
-| [K-Dense · matplotlib](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/matplotlib/SKILL.md) | Control scientific plot labels, axes and panel spacing. | Skill metadata points to [Matplotlib terms](https://github.com/matplotlib/matplotlib/tree/main/LICENSE). |
-| [K-Dense · seaborn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/seaborn/SKILL.md) | Inspect distributions and compare groups. | Check implicit aggregation. Metadata lists BSD-3-Clause. |
-| [K-Dense · geopandas](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/geopandas/SKILL.md) | Check vector geography and spatial joins. | Verify boundaries independently. Metadata lists MIT. |
-| [Mapbox · mapbox-cartography](https://github.com/mapbox/mapbox-agent-skills/blob/main/skills/mapbox-cartography/SKILL.md) | Establish map hierarchy, labeling and visual emphasis. | [MIT repository](https://github.com/mapbox/mapbox-agent-skills). Check basemap attribution and service terms. |
-| [mgifford · maps](https://github.com/mgifford/accessibility-skills/blob/main/skills/maps/SKILL.md) | Plan accessible alternatives to maps. | [AGPL-3.0 repository](https://github.com/mgifford/accessibility-skills). Reference only. |
-| [Posit · quarto-authoring](https://github.com/posit-dev/skills/blob/main/quarto/quarto-authoring/SKILL.md) | Structure tables and cross-references in existing Quarto projects. | MIT metadata. Validate each output format. |
-| [DELONG-L · paper-figures-tables](https://github.com/DELONG-L/Academic-Paper-Skills/blob/main/paper-figures-tables/SKILL.md) | Review academic comparison tables and figure evidence. | [MIT repository](https://github.com/DELONG-L/Academic-Paper-Skills). Verify every cited row. |
-| [Miaopingyi · optimize-latex-tables](https://github.com/Miaopingyi/optimize-latex-tables-skill/blob/main/SKILL.md) | Fit long technical tables into a LaTeX template. | [MIT repository](https://github.com/Miaopingyi/optimize-latex-tables-skill). Compile before checking width. |
-| [QIANJINYDX · draw-science](https://github.com/QIANJINYDX/research-drawio-skill/blob/main/skills/draw-science/SKILL.md) | Plan an editable research workflow in draw.io. | License unconfirmed. Reference only. |
-| [cathrynlavery · diagram-design](https://github.com/cathrynlavery/diagram-design/blob/main/skills/diagram-design/SKILL.md) | Clarify system boundaries and current versus proposed architecture. | MIT metadata. Validate the actual relationships. |
-| [JimLiu · baoyu-article-illustrator](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-article-illustrator/SKILL.md) | Choose locations where an explanation benefits from an illustration. | [MIT repository](https://github.com/JimLiu/baoyu-skills). Check illustration rights and generation requirements. |
-| [lovstudio · lov-document-illustrator](https://github.com/lovstudio/document-illustrator-skill/blob/main/SKILL.md) | Plan a coordinated set of illustrations across sections. | MIT metadata. Work on a copy and keep confidential material local. |
-
-## Nine implementation and publication references
+## Implementation and publication references
 
 - The UK Office for National Statistics covers [visualization principles](https://service-manual.ons.gov.uk/data-visualisation/guidance/principles) and [choropleth maps](https://service-manual.ons.gov.uk/data-visualisation/chart-types/choropleth-maps).
 - W3C explains [complex image descriptions](https://www.w3.org/WAI/tutorials/images/complex/) and [table relationships](https://www.w3.org/WAI/tutorials/tables/). Apply the concepts through the native accessibility features of each target format.

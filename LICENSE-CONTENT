@@ -21,5 +21,10 @@ Under the following terms:
 Full license text:
 https://creativecommons.org/licenses/by/4.0/legalcode
 
-For upstream credits and licenses of referenced external materials, see
-`runut-writing/references/catalog.md`.
+Upstream attributions (CC BY 4.0):
+Parts of the bilingual editing and academic workflow concepts were adapted from:
+- Microsoft Writing Style Guide (Microsoft contributors, CC BY 4.0)
+- Google Developer Documentation Style Guide (Google, CC BY 4.0)
+- Anti-AI-Slop written standard (Dharmawan, CC BY 4.0)
+- Research Skills workflow concepts (drarunmitra, CC BY 4.0)
+No third-party skill files or external code are bundled in this repository.
