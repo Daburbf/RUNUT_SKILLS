@@ -142,3 +142,10 @@ To run the local test suite, use `python -m unittest discover -s tests -v`. Test
 - [Source credits and upstream licenses](runut-writing/references/catalog.md), [publication design references](runut-writing/references/design-sources.md), and [MCP integrations](runut-writing/references/connectors.md)
 
 The catalogs describe optional tools. Installing RUNUT does not connect accounts, install servers, or grant access to third-party services. Keep private manuscripts, payment records, and personal data outside public repositories.
+
+## License
+
+- **Code and scripts** (`runut-writing/scripts/`, `tests/`): licensed under the [MIT License](LICENSE).
+- **Skill instructions and documentation** (`README.md`, `runut-writing/SKILL.md`, `runut-writing/references/`, `runut-writing/assets/`): licensed under [CC BY 4.0](LICENSE-CONTENT).
+
+See [source credits and upstream licenses](runut-writing/references/catalog.md) for attributions of referenced guides and workflows.
