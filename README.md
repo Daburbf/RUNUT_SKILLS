@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/runut-skills-logo.svg" alt="RUNUT SKILLS — Bilingual Writing, Citation Audit, and Numerical Verification" width="100%">
-</p>
-
 # RUNUT Writing
 
 [![Tests](https://github.com/Daburbf/RUNUT_SKILLS/actions/workflows/tests.yml/badge.svg)](https://github.com/Daburbf/RUNUT_SKILLS/actions/workflows/tests.yml)
