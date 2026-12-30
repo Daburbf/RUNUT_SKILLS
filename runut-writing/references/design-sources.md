@@ -1,6 +1,6 @@
 # Publication design and cover references
 
-This selection adds 15 distinct upstream skill files. The linked instructions were inspected for scope. Thirteen have visible skill or repository license labels. Two licenses remain unconfirmed. No external skill was installed, executed or copied into the package. The applications below are original design recommendations. Verify asset rights, font embedding and the current license before reuse.
+This selection adds 13 distinct upstream skill files. The linked instructions were inspected for scope. Eleven have visible skill or repository license labels. Two licenses remain unconfirmed. No external skill was installed, executed or copied into the package. The applications below are original design recommendations. Verify asset rights, font embedding and the current license before reuse.
 
 ## Choose the appropriate design
 
@@ -22,7 +22,6 @@ Where a template is binding, reserve design work for decisions left open by that
 | [ZJUZhiyuCai · book-covers](https://github.com/ZJUZhiyuCai/book-covers/blob/main/skills/book-covers/SKILL.md) | Keep the image separate from the title and author. Typeset verified wording as editable text. Compare line breaks at thumbnail size. | Literary cover techniques only when illustration is appropriate. [MIT for instructions and code, separate illustration and font terms](https://github.com/ZJUZhiyuCai/book-covers). |
 | [JimLiu · baoyu-cover-image](https://github.com/jimliu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md) | Define the subject, palette, treatment and tone from the brief. Leave clear space around long Indonesian titles. | Article artwork requires adaptation for the final page size. Keep generated imagery distinct from documentary evidence. [MIT repository](https://github.com/jimliu/baoyu-skills). |
 | [nexu-io · magazine-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/magazine-poster/SKILL.md) | For a public summary, align the dateline, headline and supporting columns along a shared grid. | The original is a poster. Avoid decorative headline effects on formal submissions. [Apache 2.0 repository](https://github.com/nexu-io/open-design). |
-| [jamditis · pdf-design](https://github.com/jamditis/claude-skills-journalism/blob/master/pdf-design/SKILL.md) | Preview the actual cover, a body page and the densest budget table during revision. Resolve layout failures before final export. | Use the commissioning organization's authorized identity. No upload is needed for local review. [MIT repository](https://github.com/jamditis/claude-skills-journalism). |
 | [JuniorCarlini · documentos-design](https://github.com/JuniorCarlini/documentos-design/blob/main/SKILL.md) | Coordinate cover metadata with Word styles and use numbered annotations on manual screenshots. | The source is tailored to Brazilian and organizational conventions. Follow the local brief. License unconfirmed, reference only. |
 
 ## Typography and print
@@ -39,7 +38,6 @@ Where a template is binding, reserve design work for decisions left open by that
 
 | Skill file | Application to report design | Limits and license |
 |---|---|---|
-| [lucifer1004 · typst](https://github.com/lucifer1004/claude-skill-typst/blob/main/skills/typst/SKILL.md) | Keep recurring page elements and title-page fields in a reusable layout for reports generated from Typst source. | Check compiler availability, packages and output fonts. Preserve an editable Word deliverable when required. [MIT repository](https://github.com/lucifer1004/claude-skill-typst). |
 | [lovstudio · lov-any2pdf](https://github.com/lovstudio/any2pdf-skill/blob/main/SKILL.md) | For Markdown input, inspect cover flow, table of contents, bookmarks, code blocks and table widths after PDF conversion. | Upstream requires a Python rendering stack. Check any conversion for lost fields or links. MIT declared in the skill. |
 | [K-Dense · latex-posters](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/latex-posters/SKILL.md) | For a separate research poster, plan the reading order and verify figure labels at their final physical size. | Poster classes and compilers are separate dependencies. Recheck sample sizes against the manuscript. [MIT repository](https://github.com/K-Dense-AI/scientific-agent-skills). |
 | [AntV · infographic-creator](https://github.com/antvis/infographic/blob/main/skills/infographic-creator/SKILL.md) | Convert a verified sequence, comparison or hierarchy into a diagram. Keep labels in the output language and supply a plain-text description. | Verify direction, grouping and omissions against the original text. [MIT repository](https://github.com/antvis/infographic). |

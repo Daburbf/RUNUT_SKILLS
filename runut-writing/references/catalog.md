@@ -1,6 +1,6 @@
 # RUNUT source and capability catalog
 
-A selection for the seven profiles, checked on 30 December 2026. This index is for tool selection or provenance. Skip it during ordinary drafting. The working rules live in SKILL.md and the task modules. The package includes original instructions and local utilities. It bundles no third-party skill code, MCP servers, copyrighted standards, keys or models.
+A selection for the seven profiles. This index is for tool selection or provenance. Skip it during ordinary drafting. The working rules live in SKILL.md and the task modules. The package includes original instructions and local utilities. It bundles no third-party skill code, MCP servers, copyrighted standards, keys or models.
 
 **How to read the checks.** A source link records a repository or documentation check. A directory listing records advertised capabilities. Neither establishes a successful installation, unrestricted reuse, article quality, security or availability with a particular account. Check the selected version and terms before installing or incorporating source material. The inventory is curated and can change. For the workflows behind the additional skill lists below see [academic research](academic.md) and [editing](voice.md). For [extra design references](design-sources.md) see the publication guide. For server options see [MCP](connectors.md).
 
@@ -29,21 +29,9 @@ Select modules from the [drarunmitra collection](https://github.com/drarunmitra/
 | slides-creator-skill | Prepare a separate teaching or defense deck when requested |
 | content-research-writer | Use only on the nonacademic track, such as public summaries |
 
-## Document and design skills
+## Document and design capabilities
 
-The [Anthropic skills index](https://github.com/anthropics/skills/tree/main/skills) lists these distinct roles. Consult each directory's license, especially the [document terms](https://github.com/anthropics/skills/blob/main/skills/docx/LICENSE.txt). Use compatible tools independently. Do not repackage their instructions under a blanket MIT or Apache license.
-
-| Role | Reference | Selection rule |
-|---|---|---|
-| Structure | [doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | Work from a brief, test against reader questions |
-| Workplace | [internal-comms](https://github.com/anthropics/skills/tree/main/skills/internal-comms) | Progress reports and internal updates |
-| Visual identity | [brand-guidelines](https://github.com/anthropics/skills/tree/main/skills/brand-guidelines) | Use the user's institution's identity and permissions |
-| Typography | [theme-factory](https://github.com/anthropics/skills/tree/main/skills/theme-factory) | Create a consistent theme only where styling is discretionary |
-| Illustration | [canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) | Standalone visual or poster |
-| Office | [docx, pdf, xlsx and pptx](https://github.com/anthropics/skills) | Use an available tool for the actual output requested |
-| PDF review | [OpenAI PDF skill](https://github.com/openai/skills/tree/main/skills/.curated/pdf) | Inspect rendered pages where available |
-
-Local at build time: docx, pptx, humanizer, antislop, antislop-copywriting, imagegen and visualize capabilities were listed. Local names do not prove upstream identity. A future installation must discover its own tools.
+Use whichever local or external document tools are available in the active environment for DOCX, PDF, XLSX, PPTX, layout, or visual review. Inspect rendered pages before delivery and do not assume a specific vendor toolchain.
 
 ## Language and reference standards
 
@@ -72,36 +60,6 @@ No endpoint is presumed unlimited, free for every use or available offline. Quer
 | [Open Library Search](https://openlibrary.org/dev/docs/api/search) | Find works and editions | Verify ISBN and pagination against the edition actually read |
 
 Additional checks and formatting: [Crossref Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/), [Zotero Word integration](https://www.zotero.org/support/word_processor_integration), [Better BibTeX](https://github.com/retorquere/zotero-better-bibtex), [CSL styles](https://github.com/citation-style-language/styles), [Citation.js](https://github.com/citation-js/citation-js), [Quarto citation handling](https://quarto.org/docs/authoring/citations.html) and [Pandoc](https://pandoc.org/MANUAL.html). Formatting a citation cannot verify its content.
-
-## Optional plugins
-
-Checked in the [ChatGPT plugin directory](https://chatgpt.com/plugins) during preparation. These 21 listings were uninstalled. Tool names are examples advertised in the directory. For Zotero only the product description was visible. Choose one provider per gap, check permissions and costs, and avoid uploading unpublished manuscripts unless authorized.
-
-| Plugin | Listed capability |
-|---|---|
-| Consensus | get_citations, get_references, search |
-| Sider Scholar | arxiv_search, pubmed_search |
-| Zotero | Desktop library search, BibTeX export and citation insertion per listing |
-| Wiley Scholar Gateway | search_wiley_fulltext |
-| Elicit | create_report, create_systematic_review, search_papers |
-| Scite | check_claim, citation_report |
-| Undermind | launch_deep_search, search_papers |
-| Academic Writing Toolkit | audit_citations, review_paragraph_logic, verify_bibtex_references |
-| SciSpace | ask_paper, find_citations_for_claim, search |
-| Canva | create-design, edit-design, search |
-| Adobe Acrobat | markdown_to_pdf, pdf_ocr |
-| Google Drive | batch_update_document, copy_file |
-| SharePoint | copy_item, create_drive_folder |
-| PDF Editor by PDF net | convert_pdf_document, compress_pdf_document |
-| Gamma | edit_gamma, export_gamma |
-| Figma | create_new_file, download_assets |
-| Mermaid Chart | display_mermaid, repair_diagram |
-| tldraw | create_board, add_image |
-| Miro | board_create, board_get_space |
-| BioRender | search-biorender, revise-leos-figure |
-| Lucid | lucid_create_diagram_from_mermaid, lucid_convert_svg_to_diagram |
-
-For a thesis, start with the supplied library, registry lookups and source passages. Use Consensus for discovery, Scite for citation context or Academic Writing Toolkit for an additional consistency pass when appropriate. No provider verdict substitutes for reading the source. For diagrams, prefer an editable local file when adequate.
 
 ## Research skill sources
 
@@ -139,7 +97,7 @@ Two additional computing research skills come from [Hugging Face Skills](https:/
 
 The links below point to upstream documentation inspected for scope. These are optional resources. The editing module contains original guidance. External instructions and code are neither bundled nor required. License labels describe the linked skill or its repository at review time. Check the relevant file before redistributing any material. No installation or performance test is implied.
 
-### Twelve skill files
+### Ten skill files
 
 | Source | Relevant use | License source |
 |---|---|---|
@@ -151,8 +109,6 @@ The links below point to upstream documentation inspected for scope. These are o
 | [Cloudflare · prose](https://github.com/cloudflare/computer/blob/main/.agents/skills/prose/SKILL.md) | Technical documentation and Markdown conventions | [MIT](https://github.com/cloudflare/computer) |
 | [Corey Haines · copy-editing](https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md) | Review marketing clarity and substantiation | [MIT](https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE) |
 | [Corey Haines · copywriting](https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md) | Audience needs, headlines and web copy | [MIT](https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE) |
-| [Anthropic · brand-review](https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/brand-review/SKILL.md) | Institutional voice and consistency across materials | [Apache 2.0](https://github.com/anthropics/knowledge-work-plugins) |
-| [Anthropic · content-creation](https://github.com/anthropics/knowledge-work-plugins/blob/main/marketing/skills/content-creation/SKILL.md) | Adapt approved material to newsletters, announcements and case studies | [Apache 2.0](https://github.com/anthropics/knowledge-work-plugins) |
 | [FonaTech · document-translation](https://github.com/FonaTech/Translation_Skills/blob/main/skills/document-translation/SKILL.md) | Source tracking and complete document translation | [MIT](https://github.com/FonaTech/Translation_Skills) |
 | [lovstudio · translation-review](https://github.com/lovstudio/skills/blob/main/skills/translation-review/SKILL.md) | Severity triage as a workflow example only. The upstream language pair is Chinese–English. | [MIT](https://github.com/lovstudio/skills/blob/main/LICENSE) |
 

@@ -1,0 +1,2 @@
+claim_id,manuscript_location,claim,source_key,source_title,identifier_or_url,version,identity_status,publication_status,access,locator,evidence_or_calculation,support,action,checked_date
+C1,Results,70 people attended against a target of 80 (87.5%),seminar2025,Synthetic Seminar Attendance Record,https://doi.org/10.0000/runut-example,1,matched,checked,full-text,"Table 1, rows 1-2",70 / 80 * 100 = 87.5%,supported,,2025-05-01

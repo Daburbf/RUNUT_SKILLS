@@ -1,0 +1,47 @@
+[
+  {
+    "id": "attended",
+    "kind": "value",
+    "location": "Table 1",
+    "source_key": "seminar2025",
+    "locator": "row 1",
+    "source": "70",
+    "reported": "70",
+    "source_unit": "people",
+    "unit": "people"
+  },
+  {
+    "id": "target",
+    "kind": "value",
+    "location": "Table 1",
+    "source_key": "seminar2025",
+    "locator": "row 2",
+    "source": "80",
+    "reported": "80",
+    "source_unit": "people",
+    "unit": "people"
+  },
+  {
+    "id": "target_rate_formula",
+    "kind": "formula",
+    "location": "Methods",
+    "source_key": "seminar2025",
+    "locator": "definition",
+    "source": "100 * attended / target",
+    "reported": "100 * attended / target"
+  },
+  {
+    "id": "target_rate",
+    "kind": "calculation",
+    "location": "Results",
+    "source_key": "seminar2025",
+    "locator": "definition",
+    "formula_id": "target_rate_formula",
+    "expression": "100 * attended / target",
+    "source_unit": "%",
+    "unit": "%",
+    "reported": "87.5",
+    "places": 1,
+    "rounding": "half-up"
+  }
+]

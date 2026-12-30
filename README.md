@@ -1,6 +1,11 @@
 # RUNUT Writing
 
-RUNUT is a bilingual writing and review skill for Codex. It helps authors draft reports, revise theses, and trace claims, equations, and numerical results back to their sources. It works in English and Indonesian.
+[![Tests](https://github.com/Daburbf/RUNUT_SKILLS/actions/workflows/tests.yml/badge.svg)](https://github.com/Daburbf/RUNUT_SKILLS/actions/workflows/tests.yml)
+[![Code License: MIT](https://img.shields.io/badge/Code-MIT-black.svg)](LICENSE)
+[![Docs License: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE-CONTENT)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](requirements-optional.txt)
+
+RUNUT is a bilingual writing, editing, and verification skill built on the open `SKILL.md` format. It helps authors draft reports, revise theses, remove formulaic phrasing, and trace claims, equations, and numerical results back to their original sources. It works in English and Indonesian.
 
 [Installation](#installation) · [Usage](#usage) · [Evidence review](#evidence-review) · [Local checks](#local-checks) · [Skill instructions](runut-writing/SKILL.md)
 
@@ -51,9 +56,9 @@ else
 fi
 ```
 
-Type `$runut-writing` in Codex. If the skill does not appear, confirm that `SKILL.md` sits directly inside the installed directory and restart Codex. See the [Codex skills guide](https://developers.openai.com/codex/skills/) for other installation options.
+Invoke `runut-writing` from your skills-compatible agent or editor. If the skill does not appear, confirm that `SKILL.md` sits directly inside the installed `runut-writing` directory and reload your workspace.
 
-The writing instructions work without additional plugins. Source verification requires access to the underlying records. DOCX and PDF production depends on the document tools available in the current environment.
+The writing instructions work standalone without external plugins. Source verification requires access to the underlying records. DOCX and PDF production depends on the document tools available in your environment.
 
 ## Usage
 
@@ -62,7 +67,7 @@ Specify the audience, language, scope, and deliverable. Attach the relevant manu
 ### Review a thesis chapter
 
 ```text
-$runut-writing Review Chapter 2 against the attached papers. For each
+Use runut-writing to review Chapter 2 against the attached papers. For each
 quantitative claim, identify the original table, row, unit, and population.
 Check the equations and list any unresolved citations separately.
 Preserve the university's citation style.
@@ -71,7 +76,7 @@ Preserve the university's citation style.
 ### Prepare an Indonesian activity report
 
 ```text
-$runut-writing Draft a student activity report (LPJ) in Indonesian using
+Use runut-writing to draft a student activity report (LPJ) in Indonesian using
 the approved proposal, attendance records, and cash ledger. Compare targets
 with outcomes and reconcile the budget with actual spending. Flag unexplained
 differences. Deliver an editable, black-and-white DOCX.
@@ -80,7 +85,7 @@ differences. Deliver an editable, black-and-white DOCX.
 ### Edit an abstract
 
 ```text
-$runut-writing Edit this abstract for clarity. Preserve my voice, sample
+Use runut-writing to edit this abstract for clarity. Preserve my voice, sample
 sizes, units, citations, and uncertainty. Report any discrepancies with
 the results table separately.
 ```
@@ -108,7 +113,7 @@ Formal documents use black text on white pages, including headings, hyperlinks, 
 For a long report, RUNUT can organize the front matter, build editable tables, place figures with source notes, and create a table of contents and separate lists of figures and tables. The optional [Word helper](runut-writing/scripts/word_report.py) uses `python-docx` to insert native fields. The fields need a compatible editor to calculate their values and page numbers. See [navigation and numbering](runut-writing/references/navigation.md) for the refresh procedure.
 
 ```text
-$runut-writing Prepare a thesis in Indonesian using the attached handbook
+Use runut-writing to prepare a thesis in Indonesian using the attached handbook
 and chapter drafts. Build the contents and separate figure and table lists.
 Draw the process diagram from the documented steps and plot the supplied
 measurements. Verify captions, source notes, and page numbers after export.
@@ -116,7 +121,7 @@ measurements. Verify captions, source notes, and page numbers after export.
 
 ## Local checks
 
-Run the checks from the repository root with Python 3.9 or later. On Windows, use `py` in place of `python` if needed. The citation, calculation, and DOCX inspection scripts use the standard library. The PDF text check requires [PyMuPDF](https://pymupdf.readthedocs.io/).
+Run the checks from the repository root with Python 3.9 or later. On Windows, use `py` in place of `python` if needed. The citation, calculation, and DOCX inspection scripts use only the Python standard library. Optional document and chart utilities use packages listed in [requirements-optional.txt](requirements-optional.txt).
 
 | Command | Purpose |
 |---|---|
@@ -124,6 +129,13 @@ Run the checks from the repository root with Python 3.9 or later. On Windows, us
 | `python runut-writing/scripts/check_numbers.py ledger.json` | Compare transcriptions and recalculate supported arithmetic using exact fractions |
 | `python runut-writing/scripts/profile_docx.py report.docx` | Inspect explicit Word section settings, styles, tables, and fields |
 | `python runut-writing/scripts/check_ink.py report.pdf` | List PDF text fonts and flag nonblack text or pages requiring inspection |
+
+To try the scripts immediately with the bundled synthetic records in [`examples/`](examples/):
+
+```sh
+python runut-writing/scripts/audit.py examples/cited.txt examples/library.json --evidence examples/evidence.csv
+python runut-writing/scripts/check_numbers.py examples/ledger.json
+```
 
 Place one citation key per line in `cited.txt`. Export the manuscript's references as a CSL-JSON array in `library.json`. Copy the [evidence ledger header](runut-writing/assets/evidence.csv) before filling in the source checks. The [numerical guide](runut-writing/references/numbers.md) includes the JSON format for calculations.
 

@@ -59,6 +59,16 @@ First identify the actor, action, object, comparison and strength of evidence. U
 - Translate the purpose of an Indonesian institutional activity rather than relying on English cognates. Choose between a public information session and a staff briefing according to the intended audience. Verify what actually happened first.
 - Replace stacked nouns with a clause when their relationship is unclear. If two interpretations remain possible, flag the ambiguity instead of guessing.
 
+### Avoid formulaic prose patterns
+
+Write directly from the material instead of relying on recycled templates. Check drafts in both languages for these recurring patterns:
+
+- **Staged openers.** Cut throat-clearing phrases (*In today's rapidly evolving landscape…*, *It is worth noting that…*, *Di era digital yang semakin berkembang pesat…*, *Penting untuk dicatat bahwa…*). Start with the subject, method or finding.
+- **Contrast crutches.** Avoid repeating *not just X, but Y* or *bukan sekadar X, melainkan Y* when a direct statement says the same thing more clearly.
+- **Inflated significance.** Replace vague prestige words (*delve*, *tapestry*, *pivotal*, *transformative*, *underscore*, *holistic*, *menyelami*, *tonggak penting*, *komprehensif dan holistik*) with the specific mechanism, scope or count.
+- **Mechanical rhythm.** Break up forced three-item lists, consecutive sentences with the same opening or length, heavy em-dash chains and repetitive **Bold label:** bullet lists when plain prose reads better.
+- **Stock closers.** End with the actual limit, decision or next step rather than a sweeping summary (*In conclusion, by embracing…*, *Kesimpulannya, dengan mengoptimalkan…*).
+
 ## 4. Edit and compare
 
 These examples use invented teaching material. They supply no evidence for a manuscript.

@@ -67,11 +67,10 @@ The helper preserves row order, uses equally spaced categories, and rejects miss
 
 ## Additional skill sources
 
-These 13 upstream skill files were checked for scope. They are optional references. No installation or execution is implied. License notes reflect the skill metadata or linked repository. Verify exact terms before redistributing any materials. External services, libraries, data and templates can have separate conditions.
+These 12 upstream skill files were checked for scope. They are optional references. No installation or execution is implied. License notes reflect the skill metadata or linked repository. Verify exact terms before redistributing any materials. External services, libraries, data and templates can have separate conditions.
 
 | Skill | Useful application | Limit or license |
 |---|---|---|
-| [OpenAI · visualization-strategy-and-critique](https://github.com/openai/plugins/blob/main/plugins/build-web-data-visualization/skills/visualization-strategy-and-critique/SKILL.md) | Compare visual choices against reader tasks and critique the result. | Web-oriented. Recheck static export. License unconfirmed. |
 | [K-Dense · matplotlib](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/matplotlib/SKILL.md) | Control scientific plot labels, axes and panel spacing. | Skill metadata points to [Matplotlib terms](https://github.com/matplotlib/matplotlib/tree/main/LICENSE). |
 | [K-Dense · seaborn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/seaborn/SKILL.md) | Inspect distributions and compare groups. | Check implicit aggregation. Metadata lists BSD-3-Clause. |
 | [K-Dense · geopandas](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/geopandas/SKILL.md) | Check vector geography and spatial joins. | Verify boundaries independently. Metadata lists MIT. |

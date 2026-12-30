@@ -1,0 +1,5 @@
+# Optional dependencies for PDF ink checks, monochrome charts, and Word report generation.
+# Core citation, calculation, and DOCX profiling scripts use only the Python standard library.
+PyMuPDF>=1.23.0
+matplotlib>=3.6.0
+python-docx>=1.1.0
