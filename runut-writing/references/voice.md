@@ -48,6 +48,12 @@ First identify the actor, action, object, comparison and strength of evidence. U
 ### Indonesian
 
 - Replace an empty introduction with the actual finding or request. Keep context when it explains why the finding matters.
+- Check **SPOK and effective sentences (*kalimat efektif*)** on every substantive sentence:
+  - **Complete Subject and Predicate (*kesepadanan*).** Do not hide the subject behind an opening preposition (*"Dalam penelitian ini menunjukkan…"* → *"Penelitian ini menunjukkan…"*), and do not leave a sentence without a main predicate due to stacked *"yang…"* clauses.
+  - **Direct Predicate–Object (*kepaduan*).** Remove intrusive prepositions between a transitive verb and its object (*"membahas tentang"*, *"menjelaskan mengenai"*, *"mengetahui akan"* → *"membahas"*, *"menjelaskan"*, *"mengetahui"*).
+  - **Conciseness (*kehematan*).** Cut double conjunctions and pleonasms (*"meskipun… namun…"*, *"agar supaya"*, *"disebabkan karena"*, *"sangat … sekali"*, *"para peneliti-peneliti"*).
+  - **Parallelism (*keparalelan*).** Keep parallel forms in lists and coordinated phrases (*"pengumpulan, pengolahan, dan menganalisis"* → *"pengumpulan, pengolahan, dan analisis"*).
+  - **Precision and logic (*kecermatan & kelogisan*).** Resolve ambiguous modifiers and illogical subject–verb pairs (*"Waktu dan tempat kami persilakan"* → *"Narasumber kami persilakan"*).
 - Use locative question words for places and questions. Avoid translating an English relative clause mechanically. Write a preposition of place separately from the next word and attach a passive verb prefix to its stem. Check consonant changes in prefixed verbs against KBBI.
 - Check technical usage before substituting a familiar word. Accuracy and precision may denote different measures. Keep respondents, informants and participants distinct when the study assigns different roles.
 - Keep formal spelling in academic prose. Preserve dialect in attributed quotations and participant transcripts according to the approved transcription convention.
@@ -61,13 +67,16 @@ First identify the actor, action, object, comparison and strength of evidence. U
 
 ### Avoid formulaic prose patterns
 
-Write directly from the material instead of relying on recycled templates. Check drafts in both languages for these recurring patterns:
+Write directly from the material instead of relying on recycled templates. Check drafts in both languages against these recurring editorial signals (informed by Wikipedia's *Signs of AI writing* field guide — treat them as prose-quality checks, not mechanical censorship rules or authorship verdicts):
 
 - **Staged openers.** Cut throat-clearing phrases (*In today's rapidly evolving landscape…*, *It is worth noting that…*, *Di era digital yang semakin berkembang pesat…*, *Penting untuk dicatat bahwa…*). Start with the subject, method or finding.
-- **Contrast crutches.** Avoid repeating *not just X, but Y* or *bukan sekadar X, melainkan Y* when a direct statement says the same thing more clearly.
-- **Inflated significance.** Replace vague prestige words (*delve*, *tapestry*, *pivotal*, *transformative*, *underscore*, *holistic*, *menyelami*, *tonggak penting*, *komprehensif dan holistik*) with the specific mechanism, scope or count.
-- **Mechanical rhythm.** Break up forced three-item lists, consecutive sentences with the same opening or length, heavy em-dash chains and repetitive **Bold label:** bullet lists when plain prose reads better.
-- **Stock closers.** End with the actual limit, decision or next step rather than a sweeping summary (*In conclusion, by embracing…*, *Kesimpulannya, dengan mengoptimalkan…*).
+- **Inflated significance and promotional tone.** Replace vague prestige words and brochure language (*delve*, *tapestry*, *pivotal*, *enduring legacy*, *serves as a testament*, *played a crucial role in shaping*, *vibrant*, *menyelami*, *tonggak penting*, *menjadi bukti nyata*, *komprehensif dan holistik*) with the specific mechanism, scope or count.
+- **Superficial trailing analyses.** Cut unearned commentary tacked onto plain facts via participial or connective tails (*…, highlighting the importance of…*, *…, reflecting broader trends…*, *…, underscoring its commitment to…*, *…, sehingga mencerminkan pentingnya…*). State only what the evidence supports.
+- **Vague attribution.** Replace anonymous consensus phrases (*experts say*, *observers note*, *it is widely believed*, *banyak ahli berpendapat*) with the actual named study, institution or record — or cut the claim.
+- **Contrast crutches and false ranges.** Avoid repeating *not just X, but Y* / *bukan sekadar X, melainkan Y* when a direct statement is clearer, and avoid decorative *from X to Y* ranges that do not span an actual scale.
+- **Copula avoidance and synonym cycling.** Use plain *is* / *has* / *adalah* / *memiliki* instead of *serves as*, *boasts*, *features* or *hadir sebagai*. Keep the same noun for the same concept instead of rotating through awkward synonyms.
+- **Mechanical rhythm and formatting tells.** Break up forced three-item lists, consecutive sentences with the same opening or length, heavy transitional glue (*furthermore*, *moreover*, *consequently*, *selain itu*, *oleh karena itu*) in every sentence, and repetitive **Bold label:** bullet lists when plain paragraphs read better.
+- **Stock closers and boilerplate outlook.** End with the actual limit, decision or next step rather than a sweeping summary (*In conclusion, by embracing…*, *Despite challenges, the future looks promising…*, *Kesimpulannya, dengan mengoptimalkan…*).
 
 ## 4. Edit and compare
 

@@ -9,7 +9,6 @@ Read the material before choosing a composition. Identify the organization, occa
 | Situation | Cover idea | Interior |
 |---|---|---|
 | Official academic submission | Exact required title block, emblem, identity and year | Institutional rules, prescribed styles and numbering |
-| Student organization LPJ | Strong event name, organizing unit, term and authorized identity | Compact recurring letterhead, numbered sections, legible financial statements |
 | Annual or impact report | A verified documentary photo with an informative title and period, or an original typographic arrangement | One key finding per section, clear data sources and captions |
 | Decision brief | Short decision-oriented opening, often no separate cover | Options, risks and required action visible on page one |
 | Engineering project | A precise drawing or relevant detail from the project | Versioned diagrams, aligned test cases and units |
@@ -22,7 +21,7 @@ Choose the simplest treatment that serves the material. Avoid decorative waves, 
 
 Start with the actual manuscript and approved assets. When a template is supplied, work on a copy and distinguish mandatory formatting from example content. When no template is supplied, use the subject and requirements to set type hierarchy and spacing. Keep a coherent font family and limit decoration to the requested scope. Never create sample files or extra alternatives unless asked.
 
-Keep cover and body settings in separate sections. Inspect inherited headers and footers. Before final delivery, remove instructional placeholders, retain intentionally blank signature areas and preserve numbered citations. For LPJ figures use the [financial checks](lpj.md).
+Keep cover and body settings in separate sections. Inspect inherited headers and footers. Before final delivery, remove instructional placeholders, retain intentionally blank signature areas and preserve numbered citations.
 
 ## Work from a reference without freezing the content
 

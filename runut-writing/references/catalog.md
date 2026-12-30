@@ -6,6 +6,8 @@ Reference standards and scholarly metadata services for the seven RUNUT profiles
 
 - [EYD V](https://ejaan.kemendikdasmen.go.id/) for Indonesian spelling and punctuation, and [KBBI VI Online](https://kbbi.kemendikdasmen.go.id/) for headwords and meanings. Check access per entry; dictionary access does not grant bulk redistribution rights.
 - [Indonesian Thematic Thesaurus](https://tesaurus.kemendikdasmen.go.id/tematis/tentang) and [Sipebi](https://kbbi.kemendikdasmen.go.id/Aplikasi/) for Indonesian lexical and editing checks. Review every suggestion in context.
+- [Wikipedia bahasa Indonesia: Kalimat efektif](https://id.wikipedia.org/wiki/Kalimat_efektif) for Indonesian SPOK completeness, parallelism, conciseness, and coherence.
+- [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) for editorial review of formulaic phrasing, inflated significance, superficial commentary, and vague attribution. Treat entries as observations, not mechanical rules.
 - [Microsoft Writing Style Guide](https://github.com/MicrosoftDocs/microsoft-style-guide) (CC BY 4.0) and [Microsoft Localization Style Guides](https://learn.microsoft.com/en-us/globalization/reference/microsoft-style-guides) for professional tone and Indonesian software terminology.
 - [Google Developer Documentation Style Guide](https://developers.google.com/style) (CC BY 4.0) for technical procedures and identifier conventions.
 - [Federal Plain Language Guidelines](https://github.com/GSA/plainlanguage.gov) (public domain / CC0) for reader-first policy and general writing.

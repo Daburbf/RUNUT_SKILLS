@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/runut-skills-logo.svg" alt="RUNUT SKILLS — Bilingual Writing, Citation Audit, and Numerical Verification" width="100%">
+</p>
+
 # RUNUT Writing
 
 [![Tests](https://github.com/Daburbf/RUNUT_SKILLS/actions/workflows/tests.yml/badge.svg)](https://github.com/Daburbf/RUNUT_SKILLS/actions/workflows/tests.yml)
@@ -73,15 +77,6 @@ Check the equations and list any unresolved citations separately.
 Preserve the university's citation style.
 ```
 
-### Prepare an Indonesian activity report
-
-```text
-Use runut-writing to draft a student activity report (LPJ) in Indonesian using
-the approved proposal, attendance records, and cash ledger. Compare targets
-with outcomes and reconcile the budget with actual spending. Flag unexplained
-differences. Deliver an editable, black-and-white DOCX.
-```
-
 ### Edit an abstract
 
 ```text
@@ -147,7 +142,7 @@ To run the local test suite, use `python -m unittest discover -s tests -v`. Test
 
 ## Guides
 
-- [Academic writing](runut-writing/references/academic.md), [report structures](runut-writing/references/playbook.md), and [student activity reports](runut-writing/references/lpj.md)
+- [Academic writing](runut-writing/references/academic.md) and [report structures](runut-writing/references/playbook.md)
 - [Author voice and bilingual editing](runut-writing/references/voice.md)
 - [Document production](runut-writing/references/production.md) and [custom cover design](runut-writing/references/design.md)
 - [Figures, diagrams and tables](runut-writing/references/visuals.md) and [automatic navigation](runut-writing/references/navigation.md)

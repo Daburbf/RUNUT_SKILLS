@@ -1,6 +1,6 @@
 ---
 name: runut-writing
-description: Draft, edit, translate, format or audit Indonesian and English writing. Use for reports, capstone projects, theses, student accountability reports (LPJ), proposals, articles, manuals, citation and bibliography checks, verification of figures and formulas, template matching, DOCX and PDF. Preserve author voice, trace calculations to sources and use plain black-on-white formal typography.
+description: Draft, edit, translate, format or audit Indonesian and English writing. Use for reports, capstone projects, theses, proposals, articles, manuals, citation and bibliography checks, verification of figures and formulas, template matching, DOCX and PDF. Preserve author voice, trace calculations to sources and use plain black-on-white formal typography.
 ---
 
 # RUNUT Writing
@@ -11,13 +11,12 @@ Accept instructions in English or Indonesian. Use the requested output language 
 
 For a short edit, use the core instructions here and return the edit directly. Do not load every module. For larger requests read only the relevant sections, reuse verified material within the task and avoid duplicate searches.
 
-**Keep documents black on white by default.** For formal work, including reports, LPJ and theses, proceed without a design question. Use black text throughout, including links, headings, tables and references. Use the prescribed font or Times New Roman 12 pt for prose if unspecified. Avoid accent colors, decorative covers, display fonts and arbitrary font mixing. Only apply a special design where explicitly requested or required by the selected template. A request for a polished document alone does not authorize color. If scope is unclear, ask once while continuing the writing. For text-only edits leave existing formatting intact.
+**Keep documents black on white by default.** For formal work, including reports and theses, proceed without a design question. Use black text throughout, including links, headings, tables and references. Use the prescribed font or Times New Roman 12 pt for prose if unspecified. Avoid accent colors, decorative covers, display fonts and arbitrary font mixing. Only apply a special design where explicitly requested or required by the selected template. A request for a polished document alone does not authorize color. If scope is unclear, ask once while continuing the writing. For text-only edits leave existing formatting intact.
 
 | Need | Read |
 |---|---|
 | Pick a report structure or review a long draft | [Playbook](references/playbook.md) |
 | Proposal, thesis, research paper or review | [Academic](references/academic.md) |
-| Campus event report or LPJ | [LPJ](references/lpj.md) |
 | Detailed diction, style matching or translation | [Voice](references/voice.md) |
 | Research, quotes, citations or bibliography | [Evidence](references/evidence.md) |
 | Quantities, equations, computations or financial statements | [Numerical verification](references/numbers.md) and [Evidence](references/evidence.md) |
@@ -39,7 +38,7 @@ Identify the reader, decision or question, deliverable and binding instructions 
 
 ## Write with care
 
-Use the author's own samples for perspective, formality and rhythm. Keep good sentences. Prefer precise verbs, concrete observations and necessary qualifications. Cut empty introductions, formulaic contrasts (*not X, but Y* / *bukan sekadar X, melainkan Y*), inflated adjectives, forced three-item lists, repetitive bold lead-ins and stock wrap-up conclusions. Vary sentence length naturally. Preserve names, terms, data, quotations, negation, units, degree of certainty and citation placement. Use EYD V and check uncertain Indonesian words in KBBI where accessible. Keep English spelling consistent. Align bilingual versions by meaning. Respect disclosure rules. Never invent personal experience or promise an authorship verdict.
+Use the author's own samples for perspective, formality and rhythm. Keep good sentences. Prefer precise verbs, concrete observations and necessary qualifications. Cut empty introductions, formulaic contrasts (*not X, but Y* / *bukan sekadar X, melainkan Y*), inflated adjectives, superficial trailing commentary (*…, highlighting the importance of…*), vague attributions (*experts say*), forced three-item lists, repetitive bold lead-ins and stock wrap-up conclusions. Vary sentence length naturally. Preserve names, terms, data, quotations, negation, units, degree of certainty and citation placement. In Indonesian, check SPOK completeness and effective sentences (*kalimat efektif*), use EYD V and verify uncertain words in KBBI where accessible. Keep English spelling consistent. Align bilingual versions by meaning. Respect disclosure rules. Never invent personal experience or promise an authorship verdict.
 
 For material factual claims, check the original source. Verify identity, publication status and passage support separately. A DOI match alone proves no claim. Reconcile citations and references in both directions. Distinguish observations from interpretation and association from causation. Never invent sources, dates, results, quotes, page numbers, approvals or checks. Flag unresolved items in a draft. Keep them out of final claims. In an audit, retain disputed originals and explain each issue.
 
