@@ -25,7 +25,7 @@ For a short edit, use the core instructions here and return the edit directly. D
 | Illustrations, photographs, diagrams, maps, plots or editable tables | [Figures and tables](references/visuals.md) |
 | Contents, lists of figures or tables, equation numbering, captions, cross-references and page labels | [Navigation](references/navigation.md) |
 | Explicitly requested custom cover or visual identity | [Design](references/design.md) |
-| Select tools, check provenance or compare integrations | [Catalog](references/catalog.md) or [MCP](references/connectors.md) |
+| Language standards or metadata services | [Standards and services](references/catalog.md) |
 
 Identify the reader, decision or question, deliverable and binding instructions from the brief, rubric, template, data and manuscript. If rules conflict, explain the specific conflict. State material assumptions. Use one primary profile.
 

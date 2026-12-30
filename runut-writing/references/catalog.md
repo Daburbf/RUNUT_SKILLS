@@ -30,5 +30,3 @@ No endpoint is presumed unlimited, free for every use, or available offline. Que
 | [Open Library Search](https://openlibrary.org/dev/docs/api/search) | Find books and editions | Verify ISBN and pagination against the edition read |
 
 Additional verification and formatting tools: [Crossref Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/), [Zotero Word integration](https://www.zotero.org/support/word_processor_integration), [Better BibTeX](https://github.com/retorquere/zotero-better-bibtex), [CSL styles](https://github.com/citation-style-language/styles), [Citation.js](https://github.com/citation-js/citation-js), [Quarto citations](https://quarto.org/docs/authoring/citations.html), and [Pandoc](https://pandoc.org/MANUAL.html). Formatting a citation never verifies its content.
-
-For optional MCP server integrations, see [connectors.md](connectors.md).

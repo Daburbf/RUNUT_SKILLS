@@ -149,15 +149,15 @@ The optional [chart helper](runut-writing/scripts/plot.py) generates monochrome 
 
 To run the local test suite, use `python -m unittest discover -s tests -v`. Tests that require missing optional packages are skipped.
 
-## Guides and attribution
+## Guides
 
 - [Academic writing](runut-writing/references/academic.md), [report structures](runut-writing/references/playbook.md), and [student activity reports](runut-writing/references/lpj.md)
 - [Author voice and bilingual editing](runut-writing/references/voice.md)
 - [Document production](runut-writing/references/production.md) and [custom cover design](runut-writing/references/design.md)
 - [Figures, diagrams and tables](runut-writing/references/visuals.md) and [automatic navigation](runut-writing/references/navigation.md)
-- [Language standards and discovery services](runut-writing/references/catalog.md) and [MCP integrations](runut-writing/references/connectors.md)
+- [Language standards and discovery services](runut-writing/references/catalog.md)
 
-The catalogs describe optional tools. Installing RUNUT does not connect accounts, install servers, or grant access to third-party services. Keep private manuscripts, payment records, and personal data outside public repositories.
+Installing RUNUT does not connect accounts, install servers, or grant access to third-party services. Keep private manuscripts, payment records, and personal data outside public repositories.
 
 ## License
 
